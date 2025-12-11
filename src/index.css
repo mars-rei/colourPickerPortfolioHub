@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import 'react-beautiful-color/dist/react-beautiful-color.css';
+
+
+html, body {
+    background-color: blanchedalmond;
+}
